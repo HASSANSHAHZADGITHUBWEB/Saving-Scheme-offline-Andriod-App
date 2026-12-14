@@ -1,0 +1,28 @@
+{
+  "expo": {
+    "name": "Saving Scheme",
+    "slug": "saving-field-app",
+    "scheme": "savingscheme",
+    "version": "1.1.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "backgroundColor": "#04382A",
+    "newArchEnabled": true,
+    "android": {
+      "package": "com.sspa.savingscheme",
+      "adaptiveIcon": { "foregroundImage": "./assets/adaptive-icon.png", "backgroundColor": "#04382A" },
+      "permissions": ["CAMERA", "RECORD_AUDIO", "ACCESS_FINE_LOCATION", "ACCESS_COARSE_LOCATION", "READ_MEDIA_IMAGES"]
+    },
+    "ios": { "bundleIdentifier": "com.sspa.savingscheme", "supportsTablet": false },
+    "plugins": [
+      "expo-router",
+      "expo-secure-store",
+      ["expo-sqlite", { "useSQLCipher": true }],
+      ["expo-build-properties", { "android": { "enableProguardInReleaseBuilds": true, "enableShrinkResourcesInReleaseBuilds": true } }],
+      ["expo-splash-screen", { "image": "./assets/splash-icon.png", "imageWidth": 200, "resizeMode": "contain", "backgroundColor": "#04382A" }],
+      ["expo-camera", { "cameraPermission": "Camera is needed for the CNIC photo and saving video", "microphonePermission": "Microphone is needed for the saving video", "recordAudioAndroid": true }],
+      ["expo-location", { "locationWhenInUsePermission": "Location is recorded with each registration" }],
+      ["expo-image-picker", { "cameraPermission": "Camera is needed for the CNIC photo", "photosPermission": "Choose the CNIC photo from your gallery" }]
+    ]
+  }
+}
